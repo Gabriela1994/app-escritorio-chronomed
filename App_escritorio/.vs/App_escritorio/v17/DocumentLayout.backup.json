@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\Repositorios\\app-escritorio-chronomed\\App_escritorio\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E6A30E6E-9E5E-4397-AD43-DF250EDFF88F}|App_escritorio.csproj|c:\\users\\usuario\\repositorios\\app-escritorio-chronomed\\app_escritorio\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E6A30E6E-9E5E-4397-AD43-DF250EDFF88F}|App_escritorio.csproj|solutionrelative:forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6A30E6E-9E5E-4397-AD43-DF250EDFF88F}|App_escritorio.csproj|c:\\users\\usuario\\repositorios\\app-escritorio-chronomed\\app_escritorio\\app_escritorio.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E6A30E6E-9E5E-4397-AD43-DF250EDFF88F}|App_escritorio.csproj|solutionrelative:app_escritorio.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6A30E6E-9E5E-4397-AD43-DF250EDFF88F}|App_escritorio.csproj|c:\\users\\usuario\\repositorios\\app-escritorio-chronomed\\app_escritorio\\forms\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6A30E6E-9E5E-4397-AD43-DF250EDFF88F}|App_escritorio.csproj|solutionrelative:forms\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 311,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginForm.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Repositorios\\app-escritorio-chronomed\\App_escritorio\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "Forms\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Repositorios\\app-escritorio-chronomed\\App_escritorio\\Forms\\LoginForm.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Forms\\LoginForm.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T12:33:41.334Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App_escritorio.csproj",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Repositorios\\app-escritorio-chronomed\\App_escritorio\\App_escritorio.csproj",
+              "RelativeDocumentMoniker": "App_escritorio.csproj",
+              "ToolTip": "C:\\Users\\Usuario\\Repositorios\\app-escritorio-chronomed\\App_escritorio\\App_escritorio.csproj",
+              "RelativeToolTip": "App_escritorio.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-06T12:32:20.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Repositorios\\app-escritorio-chronomed\\App_escritorio\\Forms\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "Forms\\LoginForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Repositorios\\app-escritorio-chronomed\\App_escritorio\\Forms\\LoginForm.Designer.cs",
+              "RelativeToolTip": "Forms\\LoginForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T12:26:24.464Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
